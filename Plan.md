@@ -10,7 +10,7 @@
 1. This page will help you add the companies which are currently interviewing and will be able to track the status for those companies.
 2. Plan to build to below APIs for the first page:
    * get   /companies
-https://github.com/pratikpalashikar/forMe/blob/develop/get-companies.png
+![](https://github.com/pratikpalashikar/forMe/blob/develop/get-companies.png)
    * put:  /companies/{id} 
      (update the company name, status, result)
    * post: /add-company
