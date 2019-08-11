@@ -14,7 +14,7 @@
    * put:  /companies/{id} 
      (update the company name, status, result)
    * post: /add-company
-
+![](https://github.com/pratikpalashikar/forMe/blob/develop/add-company.png)
      (add the new company you are targeting to interview)
 
 
