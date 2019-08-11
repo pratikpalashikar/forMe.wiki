@@ -14,6 +14,7 @@
    * put:  /companies/{id} 
      (update the company name, status, result)
    * post: /add-company
+
      (add the new company you are targeting to interview)
 
 
