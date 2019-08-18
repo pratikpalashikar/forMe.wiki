@@ -15,6 +15,7 @@
      (update the company name, status, result)
    * get /companies/{id}
      Get the specific company using the specific uuid (id)
+![](https://github.com/pratikpalashikar/forMe/blob/develop/get-specific-company.png)
    * post: /add-company
 ![](https://github.com/pratikpalashikar/forMe/blob/develop/add-company.png)
      (add the new company you are targeting to interview)
